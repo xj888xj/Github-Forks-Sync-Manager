@@ -3,7 +3,6 @@
 第一步：创建 Workflow 文件
 在你选定的“控制仓库”中，创建 .github/workflows/fork-sync.yml，写入以下内容：
 
-yaml
 name: Fork Sync
 
 on:
@@ -23,7 +22,6 @@ jobs:
       accounts: ${{ inputs.github_account || vars.FORK_SYNC_ACCOUNTS }}
     secrets:
       GH_PAT: ${{ secrets.GH_PAT }}
-
 这个工作流做了两件事：每天定时触发，以及支持手动运行并临时覆盖账号。
 
 第二步：设置 Repository Variables
